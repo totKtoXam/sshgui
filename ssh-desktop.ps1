@@ -10,7 +10,7 @@
     «на сервере» (загрузка, переименование, удаление, новая папка) и только после подтверждения.
 
 .EXAMPLE
-    pwsh -STA -File ssh-desktop.ps1 -Address 192.168.56.70 -Port 2222 -Login user
+    pwsh -STA -File ssh-desktop.ps1 -Address 192.168.0.10 -Port 22 -Login user
 #>
 param(
     [string]$ConfigPath = (Join-Path $PSScriptRoot 'connections.yml'),
